@@ -1,1 +1,626 @@
-/* Shared character-site stylesheet. Implementation pending for Week 8. */
+
+/* PIXELDEX - RESPONSIVE PURPLE GRID THEME
+   Applies to Home, Pixelmon World, and PixelDex Search.
+   Note: Keep shared layout and theme styles here. */
+
+/* RESET
+   Remove default spacing and normalize box sizing. */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body,
+h1,
+h2,
+h3,
+p,
+ul,
+figure {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* VARIABLES
+   Shared theme colors, borders, and shadow presets. */
+
+:root {
+  --bg-dark: #12081f;
+  --bg-mid: #1b1031;
+  --panel-bg: rgba(28, 16, 45, 0.88);
+
+  --purple: #ca63ff;
+  --purple-light: #e8c8ff;
+
+  --pink: #ff72dc;
+  --pink-light: #ffc9f3;
+
+  --text: #f8f4ff;
+  --text-muted: #d8cfee;
+
+  --border:
+    1px solid rgba(202, 99, 255, 0.3);
+
+  --panel-shadow:
+    0 0 12px rgba(202, 99, 255, 0.15),
+    0 0 24px rgba(202, 99, 255, 0.08);
+
+  --hover-shadow:
+    0 0 20px rgba(255, 114, 220, 0.25);
+}
+
+/* BODY + GRID BACKGROUND
+   Sets the page background and prevents horizontal overflow. */
+
+body {
+  min-height: 100vh;
+
+  color: var(--text);
+
+  font-family:
+    "Segoe UI",
+    Tahoma,
+    Geneva,
+    Verdana,
+    sans-serif;
+
+  line-height: 1.7;
+
+  background-color: var(--bg-dark);
+
+  background-image:
+    linear-gradient(
+      rgba(255, 114, 220, 0.12) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(202, 99, 255, 0.12) 1px,
+      transparent 1px
+    ),
+    radial-gradient(
+      circle at center,
+      #281548 0%,
+      var(--bg-dark) 70%
+    );
+
+  background-size:
+    40px 40px,
+    40px 40px,
+    cover;
+
+  background-attachment: fixed;
+
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+
+  position: fixed;
+
+  inset: 0;
+
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(255, 114, 220, 0.08),
+      transparent 70%
+    );
+
+  pointer-events: none;
+
+  z-index: -1;
+}
+
+/* LAYOUT
+   Centers the header, main content, and footer. */
+
+header,
+main,
+footer {
+  width: min(1100px, 92%);
+  margin-inline: auto;
+}
+
+main {
+  display: grid;
+  gap: 1.5rem;
+
+  justify-items: center;
+
+  padding: 2rem 0;
+}
+
+/* HEADER
+   Styles the main title and section headings. */
+
+header {
+  text-align: center;
+
+  padding: 2rem 0 1rem;
+}
+
+h1 {
+  font-size:
+    clamp(2.5rem, 5vw, 4.5rem);
+
+  color: white;
+
+  text-align: center;
+
+  text-shadow:
+    0 0 10px var(--purple),
+    0 0 20px var(--purple),
+    0 0 40px var(--pink);
+
+  margin-bottom: 1rem;
+}
+
+h2 {
+  text-align: center;
+
+  color: var(--pink);
+
+  margin-bottom: 1rem;
+
+  text-shadow:
+    0 0 8px rgba(255, 114, 220, 0.4);
+}
+
+h3 {
+  text-align: center;
+
+  color: var(--purple-light);
+
+  margin-bottom: .75rem;
+}
+
+/* NAVIGATION
+   Displays navigation links in a wrapping row. */
+
+nav ul {
+  list-style: none;
+
+  display: flex;
+  flex-wrap: wrap;
+
+  justify-content: center;
+
+  gap: 1rem;
+}
+
+nav a {
+  display: inline-block;
+
+  text-decoration: none;
+
+  color: white;
+
+  padding: 0.75rem 1.25rem;
+
+  border-radius: 12px;
+
+  border: var(--border);
+
+  background:
+    rgba(255, 255, 255, 0.03);
+
+  transition: all .25s ease;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  background:
+    rgba(255, 114, 220, 0.12);
+
+  box-shadow: var(--hover-shadow);
+
+  transform: translateY(-2px);
+
+  outline: none;
+}
+
+/* PANELS
+   Provides a consistent container style for page sections. */
+
+section {
+  width: 100%;
+
+  max-width: 900px;
+
+  background: var(--panel-bg);
+
+  padding: 1.5rem;
+
+  border-radius: 18px;
+
+  border: var(--border);
+
+  box-shadow: var(--panel-shadow);
+
+  backdrop-filter: blur(3px);
+}
+
+/* TEXT
+   Sets readable paragraph, list, and text spacing. */
+
+p {
+  max-width: 70ch;
+
+  margin-inline: auto;
+
+  color: var(--text-muted);
+}
+
+ul {
+  max-width: 70ch;
+
+  margin-inline: auto;
+}
+
+li {
+  color: var(--text-muted);
+
+  margin-left: 1.25rem;
+}
+
+li + li {
+  margin-top: .5rem;
+}
+
+/* FIGURES
+   Centers images and captions with a glowing border. */
+
+figure {
+  text-align: center;
+
+  max-width: 700px;
+
+  margin-inline: auto;
+}
+
+figure img {
+  width: min(100%, 450px);
+
+  margin-inline: auto;
+
+  border-radius: 18px;
+
+  border:
+    2px solid rgba(255, 114, 220, 0.35);
+
+  box-shadow:
+    0 0 15px rgba(202, 99, 255, 0.3),
+    0 0 30px rgba(255, 114, 220, 0.15);
+}
+
+figcaption {
+  margin-top: .75rem;
+
+  color: var(--pink-light);
+
+  font-style: italic;
+}
+
+/* FORMS
+   Styles labels, inputs, and primary buttons. */
+
+form {
+  display: grid;
+
+  gap: 1rem;
+}
+
+label {
+  display: grid;
+
+  gap: .4rem;
+
+  color: white;
+
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+
+  padding: .9rem;
+
+  border-radius: 10px;
+
+  border:
+    1px solid rgba(202, 99, 255, 0.4);
+
+  background:
+    rgba(18, 10, 30, 0.9);
+
+  color: white;
+}
+
+input:focus {
+  outline: none;
+
+  border-color: var(--pink);
+
+  box-shadow:
+    0 0 10px rgba(255, 114, 220, 0.4);
+}
+
+button {
+  border: none;
+
+  border-radius: 10px;
+
+  padding: .9rem 1.5rem;
+
+  color: white;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--purple),
+      var(--pink)
+    );
+
+  transition: all .25s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 0 15px rgba(255, 114, 220, 0.4);
+}
+
+/* STATUS MESSAGES
+   Styles the greeting, feedback, and result-count outputs. */
+
+#greetingMessage,
+#feedbackMessage,
+#resultCount {
+  text-align: center;
+
+  font-weight: 600;
+}
+
+#feedbackMessage {
+  color: var(--pink-light);
+}
+
+#resultCount {
+  color: var(--purple-light);
+}
+
+/* PIXELDEX RESULTS GRID
+   Displays search results in a responsive card grid. */
+
+#resultsContainer {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 1.5rem;
+
+  align-items: stretch;
+}
+
+/* INDIVIDUAL PIXELMON CARDS
+   Base layout and appearance for each search result. */
+
+.pixelmon-card {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+
+  min-width: 0;
+
+  overflow: hidden;
+
+  padding: 1.5rem;
+
+  border-radius: 16px;
+
+  border:
+    1px solid rgba(202, 99, 255, 0.35);
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(40, 22, 65, 0.98),
+      rgba(20, 12, 35, 0.98)
+    );
+
+  box-shadow:
+    0 0 12px rgba(202, 99, 255, 0.08);
+
+  transition:
+    transform .25s ease,
+    box-shadow .25s ease,
+    border-color .25s ease;
+}
+
+/* Decorative gradient across the card top. */
+
+.pixelmon-card::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 4px;
+
+  background:
+    linear-gradient(
+      90deg,
+      var(--purple),
+      var(--pink)
+    );
+}
+
+/* Card hover effect. */
+
+.pixelmon-card:hover {
+  transform: translateY(-5px);
+
+  border-color: var(--pink);
+
+  box-shadow:
+    0 0 15px rgba(202, 99, 255, 0.25),
+    0 0 25px rgba(255, 114, 220, 0.15);
+}
+
+/* PIXELMON IMAGES
+   Keeps card images contained and gives them a soft glow. */
+
+.pixelmon-card img {
+  width: 100%;
+
+  max-width: 190px;
+
+  height: 180px;
+
+  object-fit: contain;
+
+  margin: .5rem auto 1rem;
+
+  filter:
+    drop-shadow(0 0 10px rgba(202, 99, 255, 0.2));
+
+  transition: transform .25s ease;
+}
+
+.pixelmon-card:hover img {
+  transform: scale(1.06);
+}
+
+/* PIXELMON CARD TEXT
+   Styles card names and detail text. */
+
+.pixelmon-card h3 {
+  width: 100%;
+
+  color: var(--purple-light);
+
+  font-size: 1.35rem;
+
+  margin-bottom: 1rem;
+
+  text-shadow:
+    0 0 8px rgba(202, 99, 255, 0.4);
+}
+
+.pixelmon-card p {
+  width: 100%;
+
+  max-width: none;
+
+  margin: .3rem 0;
+
+  color: var(--text-muted);
+
+  font-size: .95rem;
+
+  text-align: center;
+}
+
+/* RESPONSIVE GRID
+   Note: Adjust the card columns for smaller screens. */
+
+/* Tablets */
+
+@media (max-width: 850px) {
+
+  #resultsContainer {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+/* Mobile */
+
+@media (max-width: 550px) {
+
+  #resultsContainer {
+    grid-template-columns: 1fr;
+  }
+
+  .pixelmon-card {
+    padding: 1.25rem;
+  }
+
+  .pixelmon-card img {
+    max-width: 170px;
+    height: 160px;
+  }
+
+}
+
+/* FOOTER
+   Keeps the footer text centered and visible. */
+
+footer {
+  text-align: center;
+
+  color: white;
+}
+
+/* GENERAL LINKS
+   Uses the theme accent colors for links and keyboard focus. */
+
+a {
+  color: var(--pink-light);
+
+  text-decoration: none;
+
+  transition:
+    color .25s ease,
+    text-shadow .25s ease;
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--purple-light);
+
+  text-shadow:
+    0 0 8px var(--purple),
+    0 0 14px var(--pink);
+
+  text-decoration: underline;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--pink);
+
+  outline-offset: 4px;
+
+  border-radius: 4px;
+}

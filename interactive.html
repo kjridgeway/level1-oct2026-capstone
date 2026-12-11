@@ -1,12 +1,166 @@
+
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Character interaction — pending</title>
+
+  <meta
+    name="description"
+    content="Search the PixelDex to discover Pixelmon, their types, Pokédex numbers, and biomes."
+  >
+
+  <title>PixelDex Search | StellarForge</title>
+
+  <!-- PixelDex Stylesheet -->
+  <link rel="stylesheet" href="./css/style.css">
+
+  <!-- PixelDex JavaScript -->
+  <script src="./js/script.js" defer></script>
 </head>
+
 <body>
-  <h1>Character Activity/Mission Finder</h1>
-  <p>Implementation pending for Week 8. Week 7 contains the specification, test plan, build plan, and placeholder files only.</p>
+
+  <!-- =====================================
+       HEADER
+  ====================================== -->
+
+  <header>
+
+    <h1>PixelDex Search</h1>
+
+    <nav aria-label="Main navigation">
+      <ul>
+        <li>
+          <a href="index.html">Home</a>
+        </li>
+
+        <li>
+          <a href="story.html">Pixelmon World</a>
+        </li>
+
+        <li>
+          <a href="interactive.html" aria-current="page">
+            PixelDex Search
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+  </header>
+
+  <!-- =====================================
+       MAIN CONTENT
+  ====================================== -->
+
+  <main>
+
+    <!-- SEARCH SECTION -->
+
+    <section id="pixelmonSearch">
+
+      <h2>Find a Pixelmon</h2>
+
+      <p>
+        Enter your trainer nickname and search
+        for a Pixelmon by name.
+      </p>
+
+      <form id="searchForm" novalidate>
+
+        <label for="trainerNickname">
+          Trainer Nickname
+        </label>
+
+        <input
+          id="trainerNickname"
+          name="trainerNickname"
+          type="text"
+          placeholder="Enter your trainer nickname..."
+          autocomplete="nickname"
+        >
+
+        <label for="searchQuery">
+          Pixelmon Search
+        </label>
+
+        <input
+          id="searchQuery"
+          name="searchQuery"
+          type="search"
+          placeholder="Search by Pixelmon name..."
+        >
+
+        <button type="submit">
+          Search PixelDex
+        </button>
+
+      </form>
+
+    </section>
+
+    <!-- =====================================
+         SEARCH STATUS
+    ====================================== -->
+
+    <section
+      id="searchStatus"
+      aria-live="polite"
+      aria-label="Search status"
+    >
+
+      <p id="greetingMessage"></p>
+
+      <p
+        id="feedbackMessage"
+        role="status"
+      ></p>
+
+      <p
+        id="resultCount"
+        role="status"
+      ></p>
+
+    </section>
+
+    <!-- =====================================
+         PIXELDEX RECORDS
+    ====================================== -->
+
+    <section id="pixelmonRecords">
+
+      <h2>Pixelmon Records</h2>
+
+      <p>
+        Explore the Pixelmon currently available
+        in the PixelDex database.
+      </p>
+
+      <!-- JavaScript inserts Pixelmon cards here -->
+
+      <div
+        id="resultsContainer"
+        class="pixelmon-grid"
+        aria-live="polite"
+        aria-label="Pixelmon search results"
+      ></div>
+
+    </section>
+
+  </main>
+
+  <!-- =====================================
+       FOOTER
+  ====================================== -->
+
+  <footer>
+
+    <p>
+      PixelDex is a fan-created Pixelmon database. All images are taken from: <a href="https://pokedb.org" target="_blank" rel="noopener noreferrer">https://pokedb.org</a>
+    </p>
+
+  </footer>
+
 </body>
 </html>

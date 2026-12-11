@@ -6,7 +6,7 @@ Create this as your own public **`level1-capstone`** repository and keep the sam
 
 ## My project details — complete these
 
-- My GitHub username: TODO
+- My GitHub username: kjridgeway
 - Actual public repository root URL: TODO
 - Character/site title: TODO
 - Existing character with credits / original character: TODO
@@ -15,10 +15,10 @@ Create this as your own public **`level1-capstone`** repository and keep the sam
 
 ## Keep the two assignments separate
 
-| Week 7 entry | Repository root URL to submit | Work |
-| --- | --- | --- |
-| Assignment 1 — Week 6 daily reuse | My existing `https://github.com/USERNAME/level1-week6` | Original Days 26–30 daily tasks; completed work can be resubmitted unchanged |
-| Assignment 2 — capstone preparation | My new `https://github.com/USERNAME/level1-capstone` | These specification/test/build plans and placeholders |
+| Week 7 entry                         | Repository root URL to submit                            | Work                                                                          |
+| ------------------------------------ | -------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| Assignment 1 — Week 6 daily reuse   | My existing `https://github.com/USERNAME/level1-week6` | Original Days 26–30 daily tasks; completed work can be resubmitted unchanged |
+| Assignment 2 — capstone preparation | My new `https://github.com/USERNAME/level1-capstone`   | These specification/test/build plans and placeholders                         |
 
 Replace `USERNAME` with your own username. The two URLs **differ**. Submit only the relevant root URL to each Moodle entry and complete both final submission actions. Do not upload a ZIP, screenshot, video, folder/file link, or only a live URL. Do not copy Week 6 exercises into this capstone repository, and do not create a replacement capstone repository in Week 8.
 
