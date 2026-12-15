@@ -1,5 +1,9 @@
 // Shared character-site browser script. Implementation pending for Week 8.
 // Complete the specification, test plan, and build plan before implementing.
+document.addEventListener("DOMContentLoaded", function () {
+  console.log("DOM fully loaded and Pixelmon script running");
+});
+
 const pixelmonRecords = [
   {
     title: "Charmander",
@@ -8,7 +12,7 @@ const pixelmonRecords = [
     pokedexNumber: 4,
     biome: "Mountain",
     description: "A Fire-type Pixelmon that has a flame burning at the end of its tail.",
-    image: "./images/charmander.png"
+    image: "./images/charmander.avif"
   },
   {
     title: "Charmeleon",
@@ -17,7 +21,7 @@ const pixelmonRecords = [
     pokedexNumber: 5,
     biome: "Mountain",
     description: "A Fire-type Pixelmon that becomes stronger as it evolves.",
-    image: "./images/charmeleon.png"
+    image: "./images/charmeleon.avif"
   },
   {
     title: "Charizard",
@@ -26,7 +30,7 @@ const pixelmonRecords = [
     pokedexNumber: 6,
     biome: "Mountain",
     description: "A powerful Fire and Flying-type Pixelmon that can fly.",
-    image: "./images/charizard.png"
+    image: "./images/charizard.avif"
   }
 ];
 

@@ -3,11 +3,11 @@
 Week 7 preparation only: describe planned images/sources here; actual image files and page implementation are not required now. You may use an original fictional character or an existing character with clear attribution. Keep private information and instructor solution assets out of the repository.
 
 | Planned use/page | Image/source or original artwork plan | Planned alternative/caption | Credit/source and permission/license note where applicable |
-| --- | --- | --- | --- |
-| Home/profile | TODO | TODO | TODO |
-| Story/gallery | TODO | TODO | TODO |
+| ---------------- | ------------------------------------- | --------------------------- | ---------------------------------------------------------- |
+| Home/profile     | TODO                                  | TODO                        | TODO                                                       |
+| Story/gallery    | TODO                                  | TODO                        | TODO                                                       |
 
-- Character origin and planned credit: TODO
+- Character origin and planned credit: Pixelmon- credits to [www.curseforge.com/minecraft/mc-mods/pixelmon](https://www.curseforge.com/minecraft/mc-mods/pixelmon)
 - Outside text/story source and planned credit if used: TODO
 - How I will keep filenames/relative paths readable and accurate: TODO
 
