@@ -111,7 +111,7 @@ function renderPixelmon(results) {
     // Create the Pixelmon image.
     const image = document.createElement("img");
     image.src = pixelmon.image;
-    image.alt = pixelmon.title;
+    image.alt = `Image of ${pixelmon.title}, a ${pixelmon.type} Pixelmon`;
 
     // Hide the image if its file cannot be loaded.
     image.onerror = function () {

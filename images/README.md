@@ -4,7 +4,7 @@ Week 7 preparation only: describe planned images/sources here; actual image file
 
 | Planned use/page | Image/source or original artwork plan | Planned alternative/caption | Credit/source and permission/license note where applicable |
 | ---------------- | ------------------------------------- | --------------------------- | ---------------------------------------------------------- |
-| Home/profile     | TODO                                  | TODO                        | TODO                                                       |
+| Home/profile     | Existing Image/Source                 |                             | TODO                                                       |
 | Story/gallery    | TODO                                  | TODO                        | TODO                                                       |
 
 - Character origin and planned credit: Pixelmon- credits to [www.curseforge.com/minecraft/mc-mods/pixelmon](https://www.curseforge.com/minecraft/mc-mods/pixelmon)
