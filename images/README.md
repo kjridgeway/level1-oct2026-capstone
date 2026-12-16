@@ -8,7 +8,7 @@ Week 7 preparation only: describe planned images/sources here; actual image file
 | Story/gallery    | TODO                                  | TODO                        | TODO                                                       |
 
 - Character origin and planned credit: Pixelmon- credits to [www.curseforge.com/minecraft/mc-mods/pixelmon](https://www.curseforge.com/minecraft/mc-mods/pixelmon)
-- Outside text/story source and planned credit if used: TODO
+- Outside text/story source and planned credit if used: Credits to Pixelmon creators and website for pokemon images
 - How I will keep filenames/relative paths readable and accurate: TODO
 
 Do not claim outside content as original. This plan does not require downloading images, creating new art, or copying a teacher example this week.

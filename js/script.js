@@ -1,8 +1,27 @@
-// Shared character-site browser script. Implementation pending for Week 8.
-// Complete the specification, test plan, and build plan before implementing.
+
+// ==================================================
+// PIXELMON CHARACTER SEARCH
+// Shared character-site browser script
+// ==================================================
+
+// Wait until the HTML document has finished loading.
 document.addEventListener("DOMContentLoaded", function () {
   console.log("DOM fully loaded and Pixelmon script running");
+
+  // Display all Pixelmon records when the page first opens.
+  renderPixelmon(pixelmonRecords);
+
+  // Event listener to the form.
+  if (searchForm) {
+    searchForm.addEventListener("submit", handleSearchSubmit);
+  } else {
+    console.error("Search form was not found.");
+  }
 });
+
+// ==================================================
+// PIXELMON RECORDS
+// ==================================================
 
 const pixelmonRecords = [
   {
@@ -34,13 +53,20 @@ const pixelmonRecords = [
   }
 ];
 
-// Get references to the HTML elements.
+// ==================================================
+// HTML ELEMENT REFERENCES
+// ==================================================
+
 // These IDs must match the IDs in interactive.html.
 const searchForm = document.getElementById("searchForm");
 const searchQuery = document.getElementById("searchQuery");
 const resultsContainer = document.getElementById("resultsContainer");
 const resultCount = document.getElementById("resultCount");
 const feedbackMessage = document.getElementById("feedbackMessage");
+
+// ==================================================
+// SEARCH FUNCTION
+// ==================================================
 
 // Search the records using the Pixelmon's name.
 function searchPixelmon(records, query) {
@@ -58,6 +84,10 @@ function searchPixelmon(records, query) {
     return pixelmon.title.toLowerCase().includes(cleanedQuery);
   });
 }
+
+// ==================================================
+// RENDER FUNCTION
+// ==================================================
 
 // Create and display the Pixelmon cards.
 function renderPixelmon(results) {
@@ -138,30 +168,25 @@ function renderPixelmon(results) {
   console.log("Pixelmon cards rendered:", results.length);
 }
 
-// Wait until the HTML document has finished loading.
-document.addEventListener("DOMContentLoaded", function () {
+// ==================================================
+// FORM SUBMISSION
+// ==================================================
 
-  // Display all Pixelmon records when the page first opens.
-  renderPixelmon(pixelmonRecords);
+// Handle form submission.
+function handleSearchSubmit(event) {
 
-  // Listen for the search form being submitted.
-  if (searchForm) {
-    searchForm.addEventListener("submit", function (event) {
+  // Prevent the browser from refreshing the page.
+  event.preventDefault();
 
-      // Prevent the browser from refreshing the page.
-      event.preventDefault();
+  // Get the search text entered by the user.
+  const query = searchQuery.value;
 
-      // Get the search text entered by the user.
-      const query = searchQuery.value;
+  // Find records that match the search.
+  const filteredResults = searchPixelmon(
+    pixelmonRecords,
+    query
+  );
 
-      // Find records that match the search.
-      const filteredResults = searchPixelmon(
-        pixelmonRecords,
-        query
-      );
-
-      // Display the matching records.
-      renderPixelmon(filteredResults);
-    });
-  }
-});
+  // Display the matching records.
+  renderPixelmon(filteredResults);
+}
