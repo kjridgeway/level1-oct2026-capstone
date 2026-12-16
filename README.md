@@ -7,10 +7,10 @@ Create this as your own public **`level1-capstone`** repository and keep the sam
 ## My project details — complete these
 
 - My GitHub username: kjridgeway
-- Actual public repository root URL: TODO
-- Character/site title: TODO
-- Existing character with credits / original character: TODO
-- Intended visitor and purpose: TODO
+- Actual public repository root URL: [github.com/kjridgeway/level1-oct2026-capstone.git](https://github.com/kjridgeway/level1-oct2026-capstone.git)
+- Character/site title: `PixelDex | Home`
+- Existing character with credits / original character: Existing charcter with credits completed
+- Intended visitor and purpose: Individuals playing minecraft with curseforge pixelmon mod who want to have a working pixeldex to look up what pixelmon there are.
 - Current status: preparation; implementation pending
 
 ## Keep the two assignments separate
